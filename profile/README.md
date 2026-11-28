@@ -8,7 +8,7 @@
 
 **Rust execution client for XDC & Ethereum**
 
-[Website](https://xone.sh) · [Docs](https://xone.sh/docs/) · [Benchmarks](https://xone.sh/benchmarks/) · [X @xone_sh](https://x.com/xone_sh) · [hello@xone.sh](mailto:hello@xone.sh)
+[Website](https://xone.sh) · [Source](https://github.com/xOneSH/xone-rs) · [Docs](https://xone.sh/docs/) · [Benchmarks](https://xone.sh/benchmarks/) · [xbench](https://github.com/xOneSH/xbench) · [X @xone_sh](https://x.com/xone_sh) · [hello@xone.sh](mailto:hello@xone.sh)
 
 </div>
 
@@ -35,7 +35,7 @@ Keep the `apothem` argument: without it the installer picks a different network.
 |---|---|
 | **Current release** | `v0.2.9` (commit `fd9ba240`) |
 | **Scope** | Apothem / testnet / dev-chain only. Not for mainnet. |
-| **Source** | Private until the security audit completes (see below) |
+| **Source** | [xOneSH/xone-rs](https://github.com/xOneSH/xone-rs) (public, AGPL-3.0-or-later) |
 
 ### Conformance on v0.2.9
 
@@ -52,7 +52,9 @@ These are conformance results on test suites. They are not performance results a
 
 ## Source and license
 
-The xOneRS source is **private for now**. We plan to publish it after the security audit completes, under the **Business Source License 1.1**, converting to **Apache License 2.0** four years after each release. This is a plan: the license change is not final until it is merged and published on the website.
+**[xOneRS](https://github.com/xOneSH/xone-rs)** is the public Rust execution client, licensed under **AGPL-3.0-or-later**, with a commercial licence from xOneSH for closed or hosted use. Write to [hello@xone.sh](mailto:hello@xone.sh).
+
+**[xbench](https://github.com/xOneSH/xbench)** is the public, reproducible client-benchmark harness (Apache-2.0). Results are published at [xone.sh/benchmarks](https://xone.sh/benchmarks/).
 
 ## Community and security
 
@@ -63,4 +65,7 @@ The xOneRS source is **private for now**. We plan to publish it after the securi
 
 ## Other repositories in this organization
 
-The public repositories under `xOneSH` are forks of upstream Ethereum and XDC tooling (test harnesses, specifications, Kubernetes and Docker tooling). Their READMEs and licenses are the upstream projects' own.
+- **[xOneSH/xone-rs](https://github.com/xOneSH/xone-rs)** — xOneRS, the Rust execution client (AGPL-3.0-or-later).
+- **[xOneSH/xbench](https://github.com/xOneSH/xbench)** — reproducible execution-client benchmarks (Apache-2.0).
+
+The remaining public repositories under `xOneSH` are forks of upstream Ethereum and XDC tooling (test harnesses, specifications, Kubernetes and Docker tooling). Their READMEs and licenses are the upstream projects' own.
