@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/xOneSH/.github/blob/main/SECURITY.md
+    about: Please report security issues privately by email to hello@xone.sh. Do not open a public issue.
+  - name: Documentation
+    url: https://xone.sh/docs/
+    about: Read the docs before opening an issue.
